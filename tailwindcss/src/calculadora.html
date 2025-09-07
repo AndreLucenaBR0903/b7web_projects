@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-700 items-center justify-center content-center h-screen">
+    <div class="container mx-auto max-w-md m-4 bg-white shadow-md rounded-lg p-6">
+      <div class="flex flex-col items-center justify-center space-y-4">
+        <h1 class="text-3xl font-bold uppercase">Calculadora</h1>
+        <h2 class="font-light text-gray-600 italic">Typescript</h2>
+      </div>
+      <div class="flex flex-col items-center justify-center space-y-4 mt-8">
+        <div class="p-6 w-full max-w-md">
+          <form id="calculator-form" class="space-y-4">
+            <input
+              type="number"
+              id="num1"
+              placeholder="Número 1"
+              class="w-full p-2 border rounded"
+              required
+            />
+            <input
+              type="number"
+              id="num2"
+              placeholder="Número 2"
+              class="w-full p-2 border rounded"
+              required
+            />
+            <button
+              type="submit"
+              id="calculate"
+              class="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600"
+            >
+              Calcular
+            </button>
+            <div class="mt-4 text-xl font-semibold">
+              <h2 id="result" class="text-center text-xl">
+                
+              </h2>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
